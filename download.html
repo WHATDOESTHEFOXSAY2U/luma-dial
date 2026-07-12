@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download — Luma Dial</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0B0D10">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="container nav-inner">
+    <a class="wordmark" href="index.html">Luma Dial</a>
+    <a class="btn btn-buy btn-sm" href="index.html#buy">$9.99 — one-time</a>
+  </div>
+</nav>
+
+<main class="band" style="padding-top:clamp(8rem,16vh,11rem)">
+  <div class="narrow">
+    <div class="notice">
+      <span class="caps-caption">Launch build</span>
+      <p>Checkout isn't wired up yet. The build below is the real, full app — if it earns a spot on your desk, come back and buy it when checkout is live.</p>
+    </div>
+
+    <h1 style="font-size:clamp(2.25rem,5vw,3.5rem)">Get Luma Dial.</h1>
+
+    <div class="dl-card">
+      <a class="btn btn-buy" href="downloads/LumaDial.dmg" download>Download Luma&nbsp;Dial.dmg</a>
+      <span class="caps-caption">Version 1.0.0 · ~2 MB · macOS 14+</span>
+    </div>
+
+    <div class="dl-section">
+      <span class="caps-caption">SHA-256</span>
+      <div class="checksum" id="checksum">4a60a3af5620a2451831d2f0ba856aa4bcc30d6c3ddedb9ff0750d49168e56d3</div>
+      <p class="muted" style="font-size:.875rem">Verify in Terminal: <code>shasum -a 256 ~/Downloads/LumaDial.dmg</code></p>
+    </div>
+
+    <div class="dl-section">
+      <h2>Install</h2>
+      <ol class="steps">
+        <li>Open the DMG and drag <strong>Luma Dial</strong> to <strong>Applications</strong>.</li>
+        <li>First launch: open the app once and let macOS block it, then go to <strong>System Settings → Privacy&nbsp;&amp;&nbsp;Security</strong>, scroll to <em>"Luma Dial was blocked"</em>, and click <strong>Open&nbsp;Anyway</strong>.
+          <small>macOS blocks the app because this launch build is ad-hoc signed — Developer ID signing and notarization are in progress. You only do this once. On macOS&nbsp;14, right-click&nbsp;→&nbsp;Open&nbsp;→&nbsp;Open also works.</small>
+        </li>
+        <li>Optional: in Settings, turn on <strong>Launch at login</strong> and the idle screensaver.</li>
+      </ol>
+    </div>
+
+    <div class="dl-section">
+      <h2>Requirements</h2>
+      <p class="muted">macOS 14 (Sonoma) or later · Apple silicon · ~3 MB on disk · internet only for weather (optional).</p>
+    </div>
+
+    <div class="dl-section">
+      <h2>Get help</h2>
+      <p class="muted">Stuck, or found a bug? <a href="mailto:daveparthn17@gmail.com?subject=Luma%20Dial%20support">daveparthn17@gmail.com</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <span class="wordmark">Luma Dial</span>
+    <p>A precision world clock for macOS.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="mailto:daveparthn17@gmail.com?subject=Luma%20Dial%20support">Get help</a>
+    </div>
+    <p class="credits">Type set in Jost (OFL). Weather by Open-Meteo. © <span id="year">2026</span> Luma Dial.</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
