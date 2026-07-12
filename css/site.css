@@ -52,6 +52,18 @@ body {
   overflow-x: clip;
 }
 
+/* the page itself carries a whisper of the dial's paper grain */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  pointer-events: none;
+  opacity: 0.028;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
 img { display: block; max-width: 100%; height: auto; }
 
 ::selection { background: var(--lume); color: var(--lume-btn-ink); }
@@ -77,6 +89,7 @@ h1 {
   letter-spacing: -0.02em;
   color: var(--ink);
   margin: 0.9rem 0 1.4rem;
+  text-wrap: balance;
 }
 
 h2 {
@@ -86,6 +99,7 @@ h2 {
   letter-spacing: -0.015em;
   color: var(--ink);
   margin: 0.8rem 0 1.1rem;
+  text-wrap: balance;
 }
 
 h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
@@ -165,9 +179,13 @@ h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); letter-spacing: 0.0
   z-index: 100;
   /* 0.92 alpha keeps link contrast >= 4.5:1 even composited over the night band */
   background: rgba(247, 245, 239, 0.92);
-  -webkit-backdrop-filter: blur(16px) saturate(1.1);
-  backdrop-filter: blur(16px) saturate(1.1);
+  -webkit-backdrop-filter: blur(16px) saturate(1.45);
+  backdrop-filter: blur(16px) saturate(1.45);
   border-bottom: 1px solid var(--line);
+  transition: box-shadow 0.25s ease;
+}
+.nav.scrolled {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 6px 24px rgba(22, 24, 28, 0.09);
 }
 
 .nav-inner {
@@ -210,6 +228,7 @@ h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); letter-spacing: 0.0
 .cta-row { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-bottom: 1.4rem; }
 
 .color-wall {
+  position: relative;
   margin-top: clamp(2.5rem, 6vw, 4.5rem);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
@@ -219,6 +238,76 @@ h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); letter-spacing: 0.0
   height: clamp(300px, 42vw, 560px);
   object-fit: cover;
   object-position: center;
+}
+
+/* ---------- glass (only ever over imagery — it needs something to frost) */
+
+.glass {
+  background: rgba(247, 245, 239, 0.55);
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+  backdrop-filter: blur(14px) saturate(1.5);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 20px rgba(22, 24, 28, 0.12);
+  color: var(--ink);
+}
+.glass--dark {
+  background: rgba(16, 18, 22, 0.45);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(242, 244, 247, 0.14);
+  box-shadow: inset 0 1px 0 rgba(242, 244, 247, 0.08);
+  color: var(--night-text);
+}
+
+.wall-bar {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(0.9rem, 2.2vw, 1.6rem);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.wall-bar .dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--c);
+  border: 1px solid rgba(22, 24, 28, 0.18);
+}
+@media (max-width: 720px) {
+  .wall-bar { display: none; }
+}
+
+.macro-shot { position: relative; }
+.macro-pill {
+  position: absolute;
+  left: 0.7rem;
+  bottom: 0.7rem;
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.world-chip {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 /* ---------- specs strip ---------- */
@@ -296,10 +385,24 @@ h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); letter-spacing: 0.0
 
 /* ---------- colorways ---------- */
 
+.gallery-card { position: relative; }
 .gallery-card img {
   border-radius: var(--radius);
   border: 1px solid var(--line);
   box-shadow: var(--shadow-card);
+}
+
+/* gentle lift so the imagery feels physical under the cursor */
+.macro-shot img,
+.gallery-card img,
+.exhibit {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.macro-shot:hover img,
+.gallery-card:hover img,
+.exhibit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 3px 6px rgba(22, 24, 28, 0.07), 0 18px 44px rgba(22, 24, 28, 0.13);
 }
 
 .swatches {
@@ -408,13 +511,21 @@ h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); letter-spacing: 0.0
   mask-image: radial-gradient(closest-side, #000 62%, transparent 100%);
 }
 
+/* smoked-glass label pill, echoing the app's settings faceplate */
 .lume-tile figcaption {
   display: flex;
   align-items: baseline;
-  justify-content: space-between;
   gap: 0.5rem;
-  padding: 0.8rem 0.3rem 0;
-  font-size: 0.95rem;
+  width: fit-content;
+  margin: 0.75rem auto 0;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  background: rgba(16, 18, 22, 0.45);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(242, 244, 247, 0.14);
+  box-shadow: inset 0 1px 0 rgba(242, 244, 247, 0.08);
 }
 .lume-tile figcaption strong { color: var(--night-text); font-weight: 600; }
 .lume-tile figcaption span { color: var(--night-dim); font-size: 0.85rem; }
@@ -778,5 +889,6 @@ section[id], div[id] { scroll-margin-top: 84px; }
 
 @media (prefers-reduced-motion: reduce) {
   [data-reveal] { opacity: 1; transform: none; transition: none; }
-  .btn, .faq details { transition: none; }
+  .btn, .faq details, .nav, .macro-shot img, .gallery-card img, .exhibit { transition: none; }
+  .macro-shot:hover img, .gallery-card:hover img, .exhibit:hover { transform: none; }
 }

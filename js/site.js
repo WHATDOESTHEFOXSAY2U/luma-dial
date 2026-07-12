@@ -6,6 +6,16 @@
   // reveal styles are scoped to html.js so content is visible without JS
   document.documentElement.classList.add("js");
 
+  // nav elevation: the glass bar casts a shadow once content slides under it
+  var nav = document.querySelector(".nav");
+  if (nav) {
+    var elevate = function () {
+      nav.classList.toggle("scrolled", window.scrollY > 8);
+    };
+    window.addEventListener("scroll", elevate, { passive: true });
+    elevate();
+  }
+
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   // footer year

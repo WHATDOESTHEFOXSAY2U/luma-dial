@@ -7,7 +7,7 @@
   <meta name="description" content="A native macOS world clock built like an instrument: ten colorful paper-grain dials, faceted steel markers, real day and night per city, live weather. No accounts, no tracking. One-time purchase, $9.99.">
   <meta property="og:title" content="Luma Dial — a precision world clock for macOS">
   <meta property="og:description" content="Ten colorful dials, machined from paper grain and faceted steel. Real day and night per city, live weather, no accounts. One-time purchase, $9.99.">
-  <meta property="og:image" content="https://whatdoesthefoxsay2u.github.io/luma-dial/assets/web-color-wall.jpg">
+  <meta property="og:image" content="https://whatdoesthefoxsay2u.github.io/luma-dial/assets/web-color-wall-2880.jpg">
   <meta property="og:url" content="https://whatdoesthefoxsay2u.github.io/luma-dial/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
@@ -44,8 +44,18 @@
     <span class="caps-caption" data-reveal>One-time purchase · macOS 14+ · No subscription</span>
   </div>
   <div class="color-wall" data-reveal>
-    <img src="assets/web-color-wall.jpg" width="2880" height="860" fetchpriority="high"
-         alt="Four Luma Dial faces side by side: golden yellow, sky blue, salmon, and tennis green, each with faceted steel hands and markers">
+    <picture>
+      <source type="image/webp" sizes="100vw"
+              srcset="assets/web-color-wall-1600.webp 1600w, assets/web-color-wall-2880.webp 2880w, assets/web-color-wall-4800.webp 4800w">
+      <img src="assets/web-color-wall-1600.jpg"
+           srcset="assets/web-color-wall-1600.jpg 1600w, assets/web-color-wall-2880.jpg 2880w, assets/web-color-wall-4800.jpg 4800w"
+           sizes="100vw" width="1600" height="560" fetchpriority="high"
+           alt="Four Luma Dial faces side by side: golden yellow, sky blue, salmon, and tennis green, each with faceted steel hands and markers">
+    </picture>
+    <div class="wall-bar glass" aria-hidden="true">
+      <span class="dot" style="--c:#FFB80A"></span><span class="dot" style="--c:#22ADE8"></span><span class="dot" style="--c:#FF8C6E"></span><span class="dot" style="--c:#2FB552"></span>
+      <span class="wall-bar-text">Yellow · Sky Blue · Salmon · Tennis — six more in the app</span>
+    </div>
   </div>
 </header>
 
@@ -71,8 +81,14 @@
       <p data-reveal>Hands are batons with recessed lume channels — a pale mineral tint by day, a soft glow at night. The dial itself has grain; up close it reads like paper, not pixels.</p>
     </div>
     <figure class="exhibit" data-reveal>
-      <img src="assets/web-face-day.jpg" loading="lazy" width="1440" height="1440"
-           alt="A Luma Dial face in warm white with tritium-green lume, showing faceted steel markers and baton hands">
+      <picture>
+        <source type="image/webp" sizes="(max-width: 900px) 92vw, 44vw"
+                srcset="assets/web-face-day-1080.webp 1080w, assets/web-face-day-2160.webp 2160w">
+        <img src="assets/web-face-day-1080.jpg"
+             srcset="assets/web-face-day-1080.jpg 1080w, assets/web-face-day-2160.jpg 2160w"
+             sizes="(max-width: 900px) 92vw, 44vw" loading="lazy" width="1080" height="1080"
+             alt="A Luma Dial face in warm white with tritium-green lume, showing faceted steel markers and baton hands">
+      </picture>
     </figure>
   </div>
 </section>
@@ -85,19 +101,46 @@
     </div>
     <div class="macros" data-stagger>
       <figure class="macro" data-reveal>
-        <img src="assets/web-macro-markers.jpg" loading="lazy" width="1280" height="860"
-             alt="Extreme close-up of a faceted steel marker and the minute hand tip, both filled with pale green lume">
-        <figcaption><strong>Faceted markers.</strong> Cut, beveled, lume-filled — each one catches the lamp its own way.</figcaption>
+        <div class="macro-shot">
+          <picture>
+            <source type="image/webp" sizes="(max-width: 900px) 92vw, 371px"
+                    srcset="assets/web-macro-markers-960.webp 960w, assets/web-macro-markers-1920.webp 1920w">
+            <img src="assets/web-macro-markers-960.jpg"
+                 srcset="assets/web-macro-markers-960.jpg 960w, assets/web-macro-markers-1920.jpg 1920w"
+                 sizes="(max-width: 900px) 92vw, 371px" loading="lazy" width="960" height="645"
+                 alt="Extreme close-up of a faceted steel marker and the minute hand tip, both filled with pale green lume">
+          </picture>
+          <span class="macro-pill glass" aria-hidden="true">Faceted markers</span>
+        </div>
+        <figcaption>Cut, beveled, lume-filled — each marker catches the lamp its own way.</figcaption>
       </figure>
       <figure class="macro" data-reveal>
-        <img src="assets/web-macro-grain.jpg" loading="lazy" width="1280" height="860"
-             alt="Close-up of the yellow dial's paper grain and machined sunburst, with the polished seconds hand crossing between the numerals seven and eight">
-        <figcaption><strong>Paper, not pixels.</strong> Real grain under a machined sunburst — the seconds hand rides just above it.</figcaption>
+        <div class="macro-shot">
+          <picture>
+            <source type="image/webp" sizes="(max-width: 900px) 92vw, 371px"
+                    srcset="assets/web-macro-grain-960.webp 960w, assets/web-macro-grain-1920.webp 1920w">
+            <img src="assets/web-macro-grain-960.jpg"
+                 srcset="assets/web-macro-grain-960.jpg 960w, assets/web-macro-grain-1920.jpg 1920w"
+                 sizes="(max-width: 900px) 92vw, 371px" loading="lazy" width="960" height="645"
+                 alt="Close-up of the yellow dial's paper grain and machined sunburst, with the polished seconds hand crossing between the numerals seven and eight">
+          </picture>
+          <span class="macro-pill glass" aria-hidden="true">Paper, not pixels</span>
+        </div>
+        <figcaption>Real grain under a machined sunburst — the seconds hand rides just above it.</figcaption>
       </figure>
       <figure class="macro" data-reveal>
-        <img src="assets/web-macro-hub.jpg" loading="lazy" width="1280" height="860"
-             alt="Close-up of the domed, polished center hub pinning three steel hands on a graphite dial">
-        <figcaption><strong>The hub.</strong> A domed, polished stack pins three baton hands dead center.</figcaption>
+        <div class="macro-shot">
+          <picture>
+            <source type="image/webp" sizes="(max-width: 900px) 92vw, 371px"
+                    srcset="assets/web-macro-hub-960.webp 960w, assets/web-macro-hub-1920.webp 1920w">
+            <img src="assets/web-macro-hub-960.jpg"
+                 srcset="assets/web-macro-hub-960.jpg 960w, assets/web-macro-hub-1920.jpg 1920w"
+                 sizes="(max-width: 900px) 92vw, 371px" loading="lazy" width="960" height="645"
+                 alt="Close-up of the domed, polished center hub pinning three steel hands on a graphite dial">
+          </picture>
+          <span class="macro-pill glass" aria-hidden="true">The hub</span>
+        </div>
+        <figcaption>A domed, polished stack pins three baton hands dead center.</figcaption>
       </figure>
     </div>
   </div>
@@ -111,8 +154,14 @@
       <p class="measure" data-reveal>White to Noir by day; Tritium Green to Amber after dark. Every pairing is hand-vetted — or set the dial to cycle through them on its own.</p>
     </div>
     <figure class="gallery-card" data-reveal>
-      <img src="assets/luma-dial-face-gallery.jpg" loading="lazy" width="2000" height="1238"
-           alt="Four Luma Dial colorways: yellow and salmon by day, ice blue and lime glowing at night">
+      <picture>
+        <source type="image/webp" sizes="(max-width: 1240px) 92vw, 1128px"
+                srcset="assets/web-face-gallery-1260.webp 1260w, assets/web-face-gallery-2520.webp 2520w">
+        <img src="assets/web-face-gallery-1260.jpg"
+             srcset="assets/web-face-gallery-1260.jpg 1260w, assets/web-face-gallery-2520.jpg 2520w"
+             sizes="(max-width: 1240px) 92vw, 1128px" loading="lazy" width="1260" height="780"
+             alt="Four Luma Dial colorways: yellow and salmon by day, ice blue and lime glowing at night">
+      </picture>
     </figure>
     <div class="swatches" role="list" aria-label="The ten dial colors" data-reveal>
       <span class="swatch" role="listitem" style="--c:#F4F1EA" title="White"><i></i>White</span>
@@ -137,16 +186,29 @@
       <p class="measure" data-reveal>Your local time plus up to three more cities — four faces on one wall. Each keeps its own color, its own label, and its own sky: Tokyo goes dark when Tokyo goes dark. The layout adapts from one face to four without a single extra control.</p>
     </div>
     <figure class="gallery-card" data-reveal>
-      <img src="assets/luma-dial-world-grid.jpg" loading="lazy" width="2000" height="1238"
-           alt="Four Luma Dial faces for Local, Tokyo, London, and New York, each in its own color and time of day">
+      <picture>
+        <source type="image/webp" sizes="(max-width: 1240px) 92vw, 1128px"
+                srcset="assets/web-world-grid-1680.webp 1680w, assets/web-world-grid-2880.webp 2880w, assets/web-world-grid-5040.webp 5040w">
+        <img src="assets/web-world-grid-1680.jpg"
+             srcset="assets/web-world-grid-1680.jpg 1680w, assets/web-world-grid-2880.jpg 2880w, assets/web-world-grid-5040.jpg 5040w"
+             sizes="(max-width: 1240px) 92vw, 1128px" loading="lazy" width="1680" height="1040"
+             alt="Four Luma Dial faces for Local, Tokyo, London, and New York, each in its own color and time of day">
+      </picture>
+      <span class="world-chip glass" aria-hidden="true">One wall · four skies</span>
     </figure>
   </div>
 </section>
 
 <section class="band band-night" id="night" aria-labelledby="night-h">
   <div class="beams">
-    <img src="assets/web-macro-beams.jpg" loading="lazy" width="1280" height="860"
-         alt="Two luminous clock hands crossing in the dark like beams of green light">
+    <picture>
+      <source type="image/webp" sizes="100vw"
+              srcset="assets/web-macro-beams-1440.webp 1440w, assets/web-macro-beams-2880.webp 2880w, assets/web-macro-beams-4320.webp 4320w">
+      <img src="assets/web-macro-beams-1440.jpg"
+           srcset="assets/web-macro-beams-1440.jpg 1440w, assets/web-macro-beams-2880.jpg 2880w, assets/web-macro-beams-4320.jpg 4320w"
+           sizes="100vw" loading="lazy" width="1440" height="500"
+           alt="Two luminous clock hands crossing in the dark like beams of green light">
+    </picture>
     <p class="beams-line"><span data-reveal>After dark, the steel goes quiet.</span>
     <span class="beams-sub" data-reveal>Only the light stays.</span></p>
   </div>
@@ -159,29 +221,59 @@
         <p data-reveal>Faces can switch with real daylight, city by city — or stay on the day dial forever. Your clock, your call.</p>
       </div>
       <figure class="night-card" data-reveal>
-        <img src="assets/web-hero-night.jpg" loading="lazy" width="1680" height="1680"
+        <picture>
+        <source type="image/webp" sizes="(max-width: 900px) 92vw, 46vw"
+                srcset="assets/web-hero-night-1260.webp 1260w, assets/web-hero-night-2520.webp 2520w">
+        <img src="assets/web-hero-night-1260.jpg"
+             srcset="assets/web-hero-night-1260.jpg 1260w, assets/web-hero-night-2520.jpg 2520w"
+             sizes="(max-width: 900px) 92vw, 46vw" loading="lazy" width="1260" height="1260"
              alt="Luma Dial at night: a near-black dial whose hands, markers and numerals glow tritium green">
+        </picture>
       </figure>
     </div>
     <div class="lumes" data-stagger tabindex="0" role="region" aria-label="Lume gallery">
       <figure class="lume-tile" style="--glow: rgba(107, 240, 160, 0.13)" data-reveal>
-        <img src="assets/web-lume-tritium.jpg" loading="lazy" width="920" height="920"
-             alt="Night dial glowing tritium green on the Noir dial">
+        <picture>
+          <source type="image/webp" sizes="(max-width: 760px) 44vw, 272px"
+                  srcset="assets/web-lume-tritium-690.webp 690w, assets/web-lume-tritium-1380.webp 1380w">
+          <img src="assets/web-lume-tritium-690.jpg"
+               srcset="assets/web-lume-tritium-690.jpg 690w, assets/web-lume-tritium-1380.jpg 1380w"
+               sizes="(max-width: 760px) 44vw, 272px" loading="lazy" width="690" height="690"
+               alt="Night dial glowing tritium green on the Noir dial">
+        </picture>
         <figcaption><strong>Tritium Green</strong><span>on Noir</span></figcaption>
       </figure>
       <figure class="lume-tile" style="--glow: rgba(155, 208, 255, 0.13)" data-reveal>
-        <img src="assets/web-lume-iceblue.jpg" loading="lazy" width="920" height="920"
-             alt="Night dial glowing ice blue on the Slate dial">
+        <picture>
+          <source type="image/webp" sizes="(max-width: 760px) 44vw, 272px"
+                  srcset="assets/web-lume-iceblue-690.webp 690w, assets/web-lume-iceblue-1380.webp 1380w">
+          <img src="assets/web-lume-iceblue-690.jpg"
+               srcset="assets/web-lume-iceblue-690.jpg 690w, assets/web-lume-iceblue-1380.jpg 1380w"
+               sizes="(max-width: 760px) 44vw, 272px" loading="lazy" width="690" height="690"
+               alt="Night dial glowing ice blue on the Slate dial">
+        </picture>
         <figcaption><strong>Ice Blue</strong><span>on Slate</span></figcaption>
       </figure>
       <figure class="lume-tile" style="--glow: rgba(255, 179, 71, 0.12)" data-reveal>
-        <img src="assets/web-lume-amber.jpg" loading="lazy" width="920" height="920"
-             alt="Night dial glowing warm amber on the Noir dial">
+        <picture>
+          <source type="image/webp" sizes="(max-width: 760px) 44vw, 272px"
+                  srcset="assets/web-lume-amber-690.webp 690w, assets/web-lume-amber-1380.webp 1380w">
+          <img src="assets/web-lume-amber-690.jpg"
+               srcset="assets/web-lume-amber-690.jpg 690w, assets/web-lume-amber-1380.jpg 1380w"
+               sizes="(max-width: 760px) 44vw, 272px" loading="lazy" width="690" height="690"
+               alt="Night dial glowing warm amber on the Noir dial">
+        </picture>
         <figcaption><strong>Amber</strong><span>on Noir</span></figcaption>
       </figure>
       <figure class="lume-tile" style="--glow: rgba(198, 242, 78, 0.12)" data-reveal>
-        <img src="assets/web-lume-lime.jpg" loading="lazy" width="920" height="920"
-             alt="Night dial glowing lime on the Slate dial">
+        <picture>
+          <source type="image/webp" sizes="(max-width: 760px) 44vw, 272px"
+                  srcset="assets/web-lume-lime-690.webp 690w, assets/web-lume-lime-1380.webp 1380w">
+          <img src="assets/web-lume-lime-690.jpg"
+               srcset="assets/web-lume-lime-690.jpg 690w, assets/web-lume-lime-1380.jpg 1380w"
+               sizes="(max-width: 760px) 44vw, 272px" loading="lazy" width="690" height="690"
+               alt="Night dial glowing lime on the Slate dial">
+        </picture>
         <figcaption><strong>Lime</strong><span>on Slate</span></figcaption>
       </figure>
     </div>
