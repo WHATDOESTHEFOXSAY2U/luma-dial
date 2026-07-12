@@ -55,15 +55,16 @@
     revealEls.forEach(function (el) { el.classList.add("in"); });
   }
 
-  // movement demo dials (120px face: ticks pivot about its 60px center)
+  // movement demo dials (200px face: ticks pivot about its 100px center)
   var dials = document.querySelectorAll(".demo-dial");
+  var traces = document.querySelectorAll(".demo-trace");
   if (!dials.length) return;
 
   dials.forEach(function (dial) {
     for (var i = 0; i < 4; i++) {
       var tick = document.createElement("span");
       tick.className = "tick";
-      tick.style.transformOrigin = "50% 56px";
+      tick.style.transformOrigin = "50% 96px";
       tick.style.top = "4px";
       tick.style.transform = "translateX(-50%) rotate(" + i * 90 + "deg)";
       dial.appendChild(tick);
@@ -74,6 +75,14 @@
     var pivot = document.createElement("span");
     pivot.className = "pivot";
     dial.appendChild(pivot);
+  });
+
+  // magnified trace: the needle crosses the strip once every 5 seconds,
+  // so the three quantizations become visibly different at reading size
+  traces.forEach(function (trace) {
+    var needle = document.createElement("span");
+    needle.className = "needle";
+    trace.appendChild(needle);
   });
 
   // the app's Movement.displayedSeconds(), verbatim
@@ -89,6 +98,11 @@
       var s = quantize[mode] ? quantize[mode](seconds) : seconds;
       dial.querySelector(".hand").style.transform = "rotate(" + s * 6 + "deg)";
     });
+    traces.forEach(function (trace) {
+      var mode = trace.getAttribute("data-movement");
+      var s = quantize[mode] ? quantize[mode](seconds) : seconds;
+      trace.querySelector(".needle").style.left = ((s % 5) / 5) * 100 + "%";
+    });
   }
 
   if (reduced.matches) {
@@ -103,5 +117,9 @@
     setAngles(s);
     requestAnimationFrame(frame);
   }
+  // paint the current pose immediately — rAF only fires once the tab is
+  // visible, and the first frame shouldn't wait for it either
+  var now0 = new Date();
+  setAngles(now0.getSeconds() + now0.getMilliseconds() / 1000);
   requestAnimationFrame(frame);
 })();
