@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Luma Dial — a precision world clock for macOS</title>
-  <meta name="description" content="A native macOS world clock built like an instrument: faceted steel markers, luminous hands, real day and night per city, live weather. No accounts, no tracking. One-time purchase, $9.99.">
+  <meta name="description" content="A native macOS world clock built like an instrument: ten colorful paper-grain dials, faceted steel markers, real day and night per city, live weather. No accounts, no tracking. One-time purchase, $9.99.">
   <meta property="og:title" content="Luma Dial — a precision world clock for macOS">
-  <meta property="og:description" content="Faceted steel by day. Pure lume after dark. Real day and night per city, live weather, no accounts. One-time purchase, $9.99.">
-  <meta property="og:image" content="https://whatdoesthefoxsay2u.github.io/luma-dial/assets/web-hero-night.jpg">
+  <meta property="og:description" content="Ten colorful dials, machined from paper grain and faceted steel. Real day and night per city, live weather, no accounts. One-time purchase, $9.99.">
+  <meta property="og:image" content="https://whatdoesthefoxsay2u.github.io/luma-dial/assets/web-color-wall.jpg">
   <meta property="og:url" content="https://whatdoesthefoxsay2u.github.io/luma-dial/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0B0D10">
+  <meta name="theme-color" content="#F7F5EF">
   <link rel="icon" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="css/site.css">
@@ -22,35 +22,34 @@
   <div class="container nav-inner">
     <a class="wordmark" href="index.html">Luma Dial</a>
     <div class="nav-links">
-      <a href="#night">Night</a>
+      <a href="#dials">Colors</a>
       <a href="#upclose">Up close</a>
-      <a href="#dials">Dials</a>
       <a href="#world">World</a>
+      <a href="#night">Night</a>
       <a href="#faq">FAQ</a>
     </div>
     <a class="btn btn-buy btn-sm" href="download.html">Buy — $9.99</a>
   </div>
 </nav>
 
-<header class="hero grain" aria-label="Introduction">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <span class="kicker" data-reveal>A world clock for macOS</span>
-      <h1 data-reveal>Time,<br>machined.</h1>
-      <p class="subhead" data-reveal>Faceted steel markers. Luminous hands. Up to four cities on one quiet wall — and after dark, only the lume remains.</p>
-      <div class="cta-row" data-reveal>
-        <a class="btn btn-buy" href="download.html">Buy for $9.99</a>
-        <a class="btn btn-ghost" href="#upclose">Look closer</a>
-      </div>
-      <span class="caps-caption" data-reveal>One-time purchase · macOS 14+ · No subscription</span>
+<header class="hero" aria-label="Introduction">
+  <div class="container">
+    <span class="kicker" data-reveal>A world clock for macOS</span>
+    <h1 data-reveal>Time, machined.</h1>
+    <p class="subhead" data-reveal>Ten colorful dials with real paper grain and faceted steel — built like an instrument, not drawn like an icon. Up to four cities on one quiet wall.</p>
+    <div class="cta-row" data-reveal>
+      <a class="btn btn-buy" href="download.html">Buy for $9.99</a>
+      <a class="btn btn-ghost" href="#upclose">Look closer</a>
     </div>
-    <div class="hero-visual" aria-hidden="false">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <img class="hero-face" src="assets/web-hero-night.jpg" width="1680" height="1680" fetchpriority="high"
-           alt="Luma Dial at night: a near-black dial whose hands, markers and numerals glow tritium green">
-    </div>
+    <span class="caps-caption" data-reveal>One-time purchase · macOS 14+ · No subscription</span>
+  </div>
+  <div class="color-wall" data-reveal>
+    <img src="assets/web-color-wall.jpg" width="2880" height="860" fetchpriority="high"
+         alt="Four Luma Dial faces side by side: golden yellow, sky blue, salmon, and tennis green, each with faceted steel hands and markers">
   </div>
 </header>
+
+<main>
 
 <div class="specs" role="list" aria-label="Specifications">
   <div class="container specs-inner">
@@ -78,7 +77,7 @@
   </div>
 </section>
 
-<section class="band" id="upclose" aria-labelledby="upclose-h">
+<section class="band band-tint" id="upclose" aria-labelledby="upclose-h">
   <div class="container">
     <div class="section-head">
       <span class="kicker" data-reveal>Up close</span>
@@ -91,9 +90,9 @@
         <figcaption><strong>Faceted markers.</strong> Cut, beveled, lume-filled — each one catches the lamp its own way.</figcaption>
       </figure>
       <figure class="macro" data-reveal>
-        <img src="assets/web-macro-channel.jpg" loading="lazy" width="1280" height="860"
-             alt="Night close-up of the glowing numeral ten and the hour hand's luminous channel">
-        <figcaption><strong>Stored light.</strong> Numerals and channels glow with a soft halo around a hot core.</figcaption>
+        <img src="assets/web-macro-grain.jpg" loading="lazy" width="1280" height="860"
+             alt="Close-up of the yellow dial's paper grain and machined sunburst, with the polished seconds hand crossing between the numerals seven and eight">
+        <figcaption><strong>Paper, not pixels.</strong> Real grain under a machined sunburst — the seconds hand rides just above it.</figcaption>
       </figure>
       <figure class="macro" data-reveal>
         <img src="assets/web-macro-hub.jpg" loading="lazy" width="1280" height="860"
@@ -104,20 +103,67 @@
   </div>
 </section>
 
-<div class="beams" role="img" aria-label="Two luminous hands crossing in the dark like beams of green light">
-  <img src="assets/web-macro-beams.jpg" loading="lazy" width="1280" height="860" alt="">
-  <p class="beams-line"><span data-reveal>After dark, the steel goes quiet.</span><br>
-  <span class="beams-sub" data-reveal>Only the light stays.</span></p>
-</div>
-
-<section class="band" id="night" aria-labelledby="night-h">
+<section class="band" id="dials" aria-labelledby="dials-h">
   <div class="container">
     <div class="section-head">
-      <span class="kicker" data-reveal>After dark</span>
-      <h2 id="night-h" data-reveal>Glow, not neon.</h2>
-      <p class="measure" data-reveal>At night the dial drops to a deep tint of its daytime color — near-black, never flat black. Steel goes dark. Only the lume carries light: hands, markers, numerals, each with a soft halo and a hot core. It reads across a dark room without lighting it up.</p>
+      <span class="kicker" data-reveal>Colorways</span>
+      <h2 id="dials-h" data-reveal>Ten dials. Ten lumes. Curated pairs.</h2>
+      <p class="measure" data-reveal>White to Noir by day; Tritium Green to Amber after dark. Every pairing is hand-vetted — or set the dial to cycle through them on its own.</p>
     </div>
-    <div class="lumes" data-stagger>
+    <figure class="gallery-card" data-reveal>
+      <img src="assets/luma-dial-face-gallery.jpg" loading="lazy" width="2000" height="1238"
+           alt="Four Luma Dial colorways: yellow and salmon by day, ice blue and lime glowing at night">
+    </figure>
+    <div class="swatches" role="list" aria-label="The ten dial colors" data-reveal>
+      <span class="swatch" role="listitem" style="--c:#F4F1EA" title="White"><i></i>White</span>
+      <span class="swatch" role="listitem" style="--c:#9FEBE0" title="Turquoise"><i></i>Turquoise</span>
+      <span class="swatch" role="listitem" style="--c:#22ADE8" title="Sky Blue"><i></i>Sky Blue</span>
+      <span class="swatch" role="listitem" style="--c:#16899E" title="Ocean"><i></i>Ocean</span>
+      <span class="swatch" role="listitem" style="--c:#2FB552" title="Tennis"><i></i>Tennis</span>
+      <span class="swatch" role="listitem" style="--c:#FFB80A" title="Yellow"><i></i>Yellow</span>
+      <span class="swatch" role="listitem" style="--c:#FF8C6E" title="Salmon"><i></i>Salmon</span>
+      <span class="swatch" role="listitem" style="--c:#BCA8F2" title="Lavender"><i></i>Lavender</span>
+      <span class="swatch" role="listitem" style="--c:#3C434D" title="Slate"><i></i>Slate</span>
+      <span class="swatch" role="listitem" style="--c:#16181C" title="Noir"><i></i>Noir</span>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint" id="world" aria-labelledby="world-h">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker" data-reveal>World clock</span>
+      <h2 id="world-h" data-reveal>Your cities, one wall.</h2>
+      <p class="measure" data-reveal>Your local time plus up to three more cities — four faces on one wall. Each keeps its own color, its own label, and its own sky: Tokyo goes dark when Tokyo goes dark. The layout adapts from one face to four without a single extra control.</p>
+    </div>
+    <figure class="gallery-card" data-reveal>
+      <img src="assets/luma-dial-world-grid.jpg" loading="lazy" width="2000" height="1238"
+           alt="Four Luma Dial faces for Local, Tokyo, London, and New York, each in its own color and time of day">
+    </figure>
+  </div>
+</section>
+
+<section class="band band-night" id="night" aria-labelledby="night-h">
+  <div class="beams">
+    <img src="assets/web-macro-beams.jpg" loading="lazy" width="1280" height="860"
+         alt="Two luminous clock hands crossing in the dark like beams of green light">
+    <p class="beams-line"><span data-reveal>After dark, the steel goes quiet.</span>
+    <span class="beams-sub" data-reveal>Only the light stays.</span></p>
+  </div>
+  <div class="container night-body">
+    <div class="cols">
+      <div class="text">
+        <span class="kicker" data-reveal>Night is a feature</span>
+        <h2 id="night-h" data-reveal>Glow, not neon.</h2>
+        <p data-reveal>At night the dial drops to a deep tint of its daytime color — near-black, never flat black. Steel goes dark. Only the lume carries light: hands, markers, numerals, each with a soft halo and a hot core. It reads across a dark room without lighting it up.</p>
+        <p data-reveal>Faces can switch with real daylight, city by city — or stay on the day dial forever. Your clock, your call.</p>
+      </div>
+      <figure class="night-card" data-reveal>
+        <img src="assets/web-hero-night.jpg" loading="lazy" width="1680" height="1680"
+             alt="Luma Dial at night: a near-black dial whose hands, markers and numerals glow tritium green">
+      </figure>
+    </div>
+    <div class="lumes" data-stagger tabindex="0" role="region" aria-label="Lume gallery">
       <figure class="lume-tile" data-reveal>
         <img src="assets/web-lume-tritium.jpg" loading="lazy" width="920" height="920"
              alt="Night dial glowing tritium green on the Noir dial">
@@ -140,46 +186,6 @@
       </figure>
     </div>
     <p class="aside" data-reveal>Four of ten. The rest live in the app — and every lume pairs with every dial.</p>
-  </div>
-</section>
-
-<section class="band" id="dials" aria-labelledby="dials-h">
-  <div class="container">
-    <div class="section-head">
-      <span class="kicker" data-reveal>Daylight</span>
-      <h2 id="dials-h" data-reveal>Ten dials. Ten lumes. Curated pairs.</h2>
-      <p class="measure" data-reveal>Warm White to Noir by day; Tritium Green to Amber after dark. Every pairing is hand-vetted — or set the dial to cycle through them on its own.</p>
-    </div>
-    <figure class="gallery-card" data-reveal>
-      <img src="assets/luma-dial-face-gallery.jpg" loading="lazy" width="2268" height="1404"
-           alt="Four Luma Dial colorways: yellow and salmon by day, ice blue and lime glowing at night">
-    </figure>
-    <div class="swatches" role="list" aria-label="The ten dial colors" data-reveal>
-      <span class="swatch" role="listitem" style="--c:#F4F1EA" title="White"><i></i>White</span>
-      <span class="swatch" role="listitem" style="--c:#9FEBE0" title="Turquoise"><i></i>Turquoise</span>
-      <span class="swatch" role="listitem" style="--c:#22ADE8" title="Sky Blue"><i></i>Sky Blue</span>
-      <span class="swatch" role="listitem" style="--c:#16899E" title="Ocean"><i></i>Ocean</span>
-      <span class="swatch" role="listitem" style="--c:#2FB552" title="Tennis"><i></i>Tennis</span>
-      <span class="swatch" role="listitem" style="--c:#FFB80A" title="Yellow"><i></i>Yellow</span>
-      <span class="swatch" role="listitem" style="--c:#FF8C6E" title="Salmon"><i></i>Salmon</span>
-      <span class="swatch" role="listitem" style="--c:#BCA8F2" title="Lavender"><i></i>Lavender</span>
-      <span class="swatch" role="listitem" style="--c:#3C434D" title="Slate"><i></i>Slate</span>
-      <span class="swatch" role="listitem" style="--c:#16181C" title="Noir"><i></i>Noir</span>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="world" aria-labelledby="world-h">
-  <div class="container">
-    <div class="section-head">
-      <span class="kicker" data-reveal>World clock</span>
-      <h2 id="world-h" data-reveal>Your cities, one wall.</h2>
-      <p class="measure" data-reveal>Local time plus up to three cities. Each face keeps its own color, its own label, and its own sky — Tokyo goes dark when Tokyo goes dark. The layout adapts from one face to four without a single extra control.</p>
-    </div>
-    <figure class="gallery-card" data-reveal>
-      <img src="assets/luma-dial-world-grid.jpg" loading="lazy" width="2268" height="1404"
-           alt="Four Luma Dial faces for Local, Tokyo, London, and New York, each in its own color and time of day">
-    </figure>
   </div>
 </section>
 
@@ -210,7 +216,7 @@
   </div>
 </section>
 
-<section class="band" id="details" aria-labelledby="details-h">
+<section class="band band-tint" id="details" aria-labelledby="details-h">
   <div class="container">
     <div class="section-head">
       <span class="kicker" data-reveal>Details</span>
@@ -230,7 +236,7 @@
         <p>Daylight data can switch each face independently — or set it by hand.</p>
       </div>
       <div class="detail-card" data-reveal>
-        <h3>Anti burn-in care</h3>
+        <h3>Burn-in protection</h3>
         <p>The wall drifts imperceptibly, protecting OLED displays over years of quiet duty.</p>
       </div>
       <div class="detail-card" data-reveal>
@@ -248,9 +254,10 @@
 <section class="band" id="buy" aria-labelledby="buy-h">
   <div class="container">
     <div class="price-card" data-reveal>
+      <h2 class="sr-only" id="buy-h">Buy Luma Dial</h2>
       <span class="kicker">One price</span>
       <div class="price-line">
-        <span class="price" id="buy-h">$9.99</span>
+        <span class="price">$9.99</span>
         <span class="caps-caption">One-time</span>
       </div>
       <ul class="included">
@@ -265,7 +272,7 @@
   </div>
 </section>
 
-<section class="band" id="faq" aria-labelledby="faq-h">
+<section class="band band-tint" id="faq" aria-labelledby="faq-h">
   <div class="container narrow-wrap">
     <span class="kicker" data-reveal>Questions</span>
     <h2 id="faq-h" data-reveal>FAQ</h2>
@@ -292,11 +299,13 @@
       </details>
       <details>
         <summary>What's inside it?</summary>
-        <p>Native SwiftUI, about 3 MB on disk. The Jost typeface (SIL Open Font License) and weather from the open Open-Meteo API. Nothing phones home; there are no analytics.</p>
+        <p>Native SwiftUI, about 3 MB on disk. The Jost typeface (SIL Open Font License) and weather from Open-Meteo's free public API. Nothing phones home; there are no analytics.</p>
       </details>
     </div>
   </div>
 </section>
+
+</main>
 
 <footer class="footer">
   <div class="container">

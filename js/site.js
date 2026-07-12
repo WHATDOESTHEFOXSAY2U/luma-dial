@@ -3,6 +3,9 @@
 (function () {
   "use strict";
 
+  // reveal styles are scoped to html.js so content is visible without JS
+  document.documentElement.classList.add("js");
+
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   // footer year

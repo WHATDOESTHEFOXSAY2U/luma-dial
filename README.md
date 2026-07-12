@@ -5,7 +5,7 @@
 A precision world clock for macOS. Faceted steel markers, luminous hands, real day
 and night per city, live weather — no accounts, no tracking. One-time purchase, $9.99.
 
-![Luma Dial at night](assets/web-hero-night.jpg)
+![Four colorful Luma Dial faces](assets/web-color-wall.jpg)
 
 - Ten dials, ten lumes, hand-vetted pairings
 - Up to four cities on one wall, each with its own sky
